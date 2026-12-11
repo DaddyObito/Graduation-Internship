@@ -1,0 +1,9 @@
+﻿cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Graduation Internship GitHub Practice"
+authors:
+  - family-names: "LAAZIZ"
+    given-names: "AMINE"
+version: 1.0.0
+date-released: 2026-12-11
+repository-code: "https://github.com/DaddyObito/Graduation-Internship"
